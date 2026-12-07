@@ -1,0 +1,1 @@
+{"editor.formatOnSave":true,"files.exclude":{"**/.ipynb_checkpoints":true,"**/__pycache__":true},"jupyter.askForKernelRestart":false,"python.defaultInterpreterPath":"${workspaceFolder}/venv/Scripts/python.exe","python.terminal.activateEnvironment":true}

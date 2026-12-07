@@ -1,0 +1,1056 @@
+condition,drugName,mean_rating,review_count,median_useful,median_review_len
+ADHD,Adderall,8.33125,160,35.0,490.5
+ADHD,Adderall XR,8.14018691588785,107,23.0,492.0
+ADHD,Adzenys XR-ODT,6.277777777777778,18,9.0,545.5
+ADHD,Amphetamine,6.613636363636363,44,9.0,347.5
+ADHD,Amphetamine / dextroamphetamine,7.997167138810198,353,23.0,499.0
+ADHD,Armodafinil,7.375,8,27.0,433.0
+ADHD,Atomoxetine,5.4088669950738915,203,21.0,548.0
+ADHD,Bupropion,7.793103448275862,58,54.0,553.0
+ADHD,Clonidine,8.916666666666666,24,59.0,544.0
+ADHD,Concerta,7.247368421052632,190,28.5,568.5
+ADHD,Cylert,9.5,6,12.5,677.5
+ADHD,Daytrana,8.244444444444444,45,20.0,590.0
+ADHD,Desoxyn,9.5625,16,79.0,466.0
+ADHD,Dexedrine,8.63265306122449,49,45.0,520.0
+ADHD,Dexmethylphenidate,7.443298969072165,97,28.0,569.0
+ADHD,Dextroamphetamine,8.691176470588236,68,22.0,492.0
+ADHD,Dyanavel XR,6.375,8,8.0,214.0
+ADHD,Evekeo,7.538461538461538,13,11.0,296.0
+ADHD,Focalin,6.9,40,31.0,531.5
+ADHD,Focalin XR,7.78,50,29.0,571.5
+ADHD,Guanfacine,5.890756302521009,119,33.0,608.0
+ADHD,Intuniv,6.060975609756097,82,52.0,546.0
+ADHD,Kapvay,7.833333333333333,12,61.0,717.5
+ADHD,Lisdexamfetamine,7.628992628992629,407,24.0,589.0
+ADHD,Metadate CD,6.851851851851852,27,21.0,552.0
+ADHD,Methamphetamine,8.565217391304348,23,63.0,402.0
+ADHD,Methylin,8.5,8,21.5,277.5
+ADHD,Methylin ER,8.428571428571429,7,24.0,245.0
+ADHD,Methylphenidate,7.342783505154639,388,23.0,528.5
+ADHD,Modafinil,8.75,16,34.5,635.5
+ADHD,Mydayis,4.7272727272727275,11,7.0,520.0
+ADHD,Nuvigil,8.333333333333334,6,45.5,487.0
+ADHD,Pemoline,9.5,6,8.5,591.0
+ADHD,Quillivant XR,5.3,10,10.0,389.5
+ADHD,Ritalin,7.524590163934426,61,29.0,477.0
+ADHD,Ritalin LA,9.0,7,16.0,337.0
+ADHD,Strattera,5.50761421319797,197,22.0,519.0
+ADHD,Vyvanse,7.698979591836735,392,24.0,601.5
+ADHD,Wellbutrin XL,9.0,6,59.0,463.5
+ADHD,Zenzedi,8.5,8,10.0,398.5
+Abnormal Uterine Bleeding,Alesse,4.142857142857143,7,2.0,489.0
+Abnormal Uterine Bleeding,Apri,6.0,5,3.0,395.0
+Abnormal Uterine Bleeding,Aviane,7.666666666666667,6,4.5,412.5
+Abnormal Uterine Bleeding,Cryselle,4.333333333333333,9,1.0,465.0
+Abnormal Uterine Bleeding,Depo-Provera,3.1545189504373177,343,9.0,536.0
+Abnormal Uterine Bleeding,Estarylla,4.181818181818182,11,4.0,438.0
+Abnormal Uterine Bleeding,Ethinyl estradiol / levonorgestrel,4.388888888888889,108,4.0,561.0
+Abnormal Uterine Bleeding,Ethinyl estradiol / norethindrone,5.435294117647059,85,4.0,640.0
+Abnormal Uterine Bleeding,Ethinyl estradiol / norgestimate,4.45945945945946,148,4.0,511.5
+Abnormal Uterine Bleeding,Ethinyl estradiol / norgestrel,5.823529411764706,17,1.0,366.0
+Abnormal Uterine Bleeding,Gildess Fe 1 / 20,3.5,6,0.0,711.5
+Abnormal Uterine Bleeding,Junel Fe 1 / 20,5.428571428571429,7,6.0,640.0
+Abnormal Uterine Bleeding,Levonorgestrel,5.322463768115942,276,10.0,629.5
+Abnormal Uterine Bleeding,LoSeasonique,4.363636363636363,11,6.0,557.0
+Abnormal Uterine Bleeding,Loestrin 24 Fe,6.424242424242424,33,9.0,565.0
+Abnormal Uterine Bleeding,Lyza,2.6,5,11.0,367.0
+Abnormal Uterine Bleeding,Medroxyprogesterone,3.2905759162303663,382,10.0,526.0
+Abnormal Uterine Bleeding,Megestrol,6.5,16,16.0,531.5
+Abnormal Uterine Bleeding,Microgestin Fe 1 / 20,4.6,5,4.0,431.0
+Abnormal Uterine Bleeding,Mirena,5.2204724409448815,254,11.0,645.5
+Abnormal Uterine Bleeding,Mononessa,6.315789473684211,19,6.0,418.0
+Abnormal Uterine Bleeding,Nora-Be,4.9,10,14.5,471.5
+Abnormal Uterine Bleeding,Norethindrone,4.064516129032258,62,10.0,431.5
+Abnormal Uterine Bleeding,Ortho Tri-Cyclen,6.333333333333333,6,2.0,395.0
+Abnormal Uterine Bleeding,Previfem,5.666666666666667,6,0.0,709.5
+Abnormal Uterine Bleeding,Provera,4.666666666666667,36,33.0,500.5
+Abnormal Uterine Bleeding,Quasense,3.0,7,3.0,560.0
+Abnormal Uterine Bleeding,Seasonique,3.8947368421052633,38,7.0,650.0
+Abnormal Uterine Bleeding,Sprintec,3.9444444444444446,36,5.5,509.0
+Abnormal Uterine Bleeding,Tri-Lo-Sprintec,1.1428571428571428,7,2.0,601.0
+Abnormal Uterine Bleeding,Tri-Previfem,3.3636363636363638,11,7.0,356.0
+Abnormal Uterine Bleeding,Tri-Sprintec,4.84,25,7.0,563.0
+Abnormal Uterine Bleeding,TriNessa,5.833333333333333,12,3.5,543.5
+Acne,Acanya,7.4222222222222225,45,9.0,364.0
+Acne,Accutane,8.401869158878505,321,16.0,626.0
+Acne,Aczone,7.294573643410852,129,12.0,532.0
+Acne,Adapalene,7.4147727272727275,176,11.0,630.0
+Acne,Adapalene / benzoyl peroxide,7.521410579345088,397,7.0,564.0
+Acne,Amnesteem,7.809523809523809,21,8.0,710.0
+Acne,Atralin,8.08,25,20.0,596.0
+Acne,Azelaic acid,8.3125,16,16.0,399.5
+Acne,Bactrim,8.903846153846153,52,22.0,457.5
+Acne,Bactrim DS,8.533333333333333,15,13.0,620.0
+Acne,Benzaclin,8.865384615384615,52,13.0,489.0
+Acne,Benzamycin,7.666666666666667,6,9.0,436.0
+Acne,Benzoyl peroxide,8.818181818181818,22,16.0,295.0
+Acne,Benzoyl peroxide / clindamycin,7.782442748091603,262,9.0,475.0
+Acne,Benzoyl peroxide / erythromycin,8.75,24,9.5,461.0
+Acne,Beyaz,7.722222222222222,18,7.5,626.5
+Acne,Claravis,8.25,64,12.0,532.0
+Acne,Clarifoam EF,9.2,5,18.0,370.0
+Acne,Clindamycin,7.73469387755102,49,29.0,381.0
+Acne,Clindamycin / tretinoin,7.378378378378378,74,7.0,603.5
+Acne,Dapsone,7.2362204724409445,127,11.0,504.0
+Acne,Differin,7.273684210526316,95,21.0,563.0
+Acne,Doryx,7.622222222222222,45,16.0,341.0
+Acne,Doxy 100,9.0,5,29.0,381.0
+Acne,Doxycycline,7.437673130193906,361,11.0,534.0
+Acne,Drospirenone / ethinyl estradiol,7.015075376884422,199,9.0,554.0
+Acne,Drospirenone / ethinyl estradiol / levomefolate calcium,7.7368421052631575,19,10.0,514.0
+Acne,Duac,7.55,120,12.0,492.0
+Acne,Epiduo,7.33248730964467,394,9.0,526.5
+Acne,Epiduo Forte,7.277777777777778,18,3.0,745.5
+Acne,Estarylla,5.5,6,5.0,488.0
+Acne,Ethinyl estradiol / norethindrone,3.9069767441860463,129,4.0,512.0
+Acne,Ethinyl estradiol / norgestimate,5.897674418604651,215,4.0,590.0
+Acne,Finacea,8.25,12,24.0,323.0
+Acne,Gianvi,7.7727272727272725,22,8.0,459.5
+Acne,Gildess Fe 1 / 20,4.111111111111111,9,2.0,650.0
+Acne,Isotretinoin,8.381044487427467,517,13.0,647.0
+Acne,Junel Fe 1 / 20,5.923076923076923,13,6.0,651.0
+Acne,Loestrin 24 Fe,3.206896551724138,58,6.5,499.0
+Acne,Loryna,5.8,15,2.0,726.0
+Acne,Microgestin Fe 1 / 20,4.285714285714286,14,3.0,457.5
+Acne,Microgestin Fe 1.5 / 30,2.8,5,1.0,326.0
+Acne,Minocin,7.666666666666667,6,13.5,361.5
+Acne,Minocycline,6.387931034482759,232,7.0,460.0
+Acne,Monodox,7.913043478260869,23,17.0,399.0
+Acne,Ocella,8.222222222222221,9,7.0,419.0
+Acne,Onexton,8.357142857142858,14,9.0,654.0
+Acne,Ortho Tri-Cyclen,5.641025641025641,39,8.0,635.0
+Acne,PanOxyl,9.6,5,21.0,406.0
+Acne,Retin-A,8.28125,32,29.5,737.0
+Acne,Solodyn,6.966666666666667,60,14.5,463.0
+Acne,Spironolactone,7.713483146067416,178,18.0,684.0
+Acne,Sulfacetamide sodium / sulfur,7.333333333333333,18,8.5,280.0
+Acne,Sulfamethoxazole / trimethoprim,8.387096774193548,93,14.0,471.0
+Acne,Tazarotene,7.666666666666667,9,7.0,441.0
+Acne,Tazorac,7.285714285714286,7,3.0,454.0
+Acne,Tetracycline,8.222222222222221,18,5.0,343.0
+Acne,Tretinoin,7.881578947368421,228,13.5,626.0
+Acne,Tri-Previfem,5.678571428571429,28,4.0,558.0
+Acne,Tri-Sprintec,5.388059701492537,67,7.0,572.0
+Acne,TriNessa,6.783333333333333,60,5.0,554.5
+Acne,Veltin,7.647058823529412,17,11.0,479.0
+Acne,Yasmin,6.796875,64,8.5,616.0
+Acne,Yaz,7.0,73,12.0,585.0
+Acne,Zenatane,8.166666666666666,6,7.0,754.5
+Acne,Ziana,7.304347826086956,46,11.0,471.5
+Anxiety,Alprazolam,8.869158878504672,428,25.5,407.5
+Anxiety,Atarax,6.26,50,42.5,342.0
+Anxiety,Atenolol,7.578947368421052,19,47.0,277.0
+Anxiety,Ativan,8.272189349112425,169,45.0,378.0
+Anxiety,BuSpar,6.476394849785407,233,52.0,440.0
+Anxiety,Bupropion,7.0181818181818185,55,39.0,620.0
+Anxiety,Buspirone,6.164619164619165,407,27.0,479.0
+Anxiety,Chlordiazepoxide,8.2,15,19.0,245.0
+Anxiety,Clonazepam,8.612244897959183,392,27.0,434.0
+Anxiety,Clonidine,7.523809523809524,21,43.0,335.0
+Anxiety,Clorazepate,8.833333333333334,18,41.5,382.0
+Anxiety,Cymbalta,7.185483870967742,124,46.5,591.5
+Anxiety,Desvenlafaxine,7.391752577319588,97,17.0,520.0
+Anxiety,Diazepam,8.857843137254902,204,52.5,408.5
+Anxiety,Doxepin,7.5,10,29.0,386.5
+Anxiety,Duloxetine,6.88,125,39.0,567.0
+Anxiety,Effexor XR,7.5353535353535355,99,61.0,582.0
+Anxiety,Escitalopram,7.909090909090909,484,23.0,607.5
+Anxiety,Gabapentin,8.015544041450777,193,69.0,532.0
+Anxiety,Hydroxyzine,5.67936507936508,315,26.0,355.0
+Anxiety,Klonopin,8.681222707423581,229,51.0,413.0
+Anxiety,Klonopin Wafer,9.6,5,22.0,93.0
+Anxiety,Lamotrigine,6.95,20,18.5,523.0
+Anxiety,Lexapro,7.841397849462366,372,32.0,581.5
+Anxiety,Librium,7.5,8,30.0,290.0
+Anxiety,Lorazepam,8.327759197324415,299,26.0,345.0
+Anxiety,Meprobamate,7.8,5,13.0,736.0
+Anxiety,Mirtazapine,7.093959731543624,149,39.0,459.0
+Anxiety,Neurontin,8.0,9,115.0,400.0
+Anxiety,Niravam,9.8,5,40.0,154.0
+Anxiety,Oxazepam,9.208333333333334,24,48.0,335.0
+Anxiety,Oxcarbazepine,4.444444444444445,9,9.0,408.0
+Anxiety,Paroxetine,7.430303030303031,165,39.0,481.0
+Anxiety,Paxil,7.386363636363637,132,49.5,418.0
+Anxiety,Paxil CR,8.666666666666666,6,16.5,353.0
+Anxiety,Pristiq,7.061538461538461,65,14.0,530.0
+Anxiety,Prochlorperazine,5.333333333333333,6,8.0,590.0
+Anxiety,Propranolol,7.98936170212766,94,32.5,582.0
+Anxiety,Remeron,7.277777777777778,18,79.0,427.0
+Anxiety,Risperidone,6.0476190476190474,21,23.0,377.0
+Anxiety,Serax,8.285714285714286,7,67.0,225.0
+Anxiety,Tramadol,9.454545454545455,33,61.0,548.0
+Anxiety,Trazodone,7.928571428571429,42,82.0,465.0
+Anxiety,Valium,9.071428571428571,98,78.5,386.0
+Anxiety,Venlafaxine,6.813793103448276,145,36.0,507.0
+Anxiety,Viibryd,8.6,5,108.0,510.0
+Anxiety,Vilazodone,6.7,20,12.0,685.5
+Anxiety,Vistaril,5.712765957446808,94,53.5,331.0
+Anxiety,Xanax,8.713780918727915,283,35.0,436.0
+Anxiety,Xanax XR,9.047619047619047,21,38.0,447.0
+Anxiety and Stress,Amitriptyline,7.454545454545454,66,59.0,491.0
+Anxiety and Stress,Celexa,7.542016806722689,238,52.0,576.5
+Anxiety and Stress,Citalopram,7.685851318944844,417,37.0,580.0
+Anxiety and Stress,Effexor,7.666666666666667,30,32.0,480.0
+Anxiety and Stress,Effexor XR,7.95,20,26.0,511.0
+Anxiety and Stress,Elavil,9.88888888888889,9,104.0,313.0
+Anxiety and Stress,Fluoxetine,7.636363636363637,231,51.0,559.0
+Anxiety and Stress,Fluvoxamine,6.107142857142857,28,26.0,476.0
+Anxiety and Stress,Luvox,5.625,16,43.5,474.5
+Anxiety and Stress,Paroxetine,6.6521739130434785,69,23.0,417.0
+Anxiety and Stress,Paxil,6.2407407407407405,54,30.0,394.0
+Anxiety and Stress,Prazosin,9.833333333333334,6,91.0,388.5
+Anxiety and Stress,Prozac,7.653061224489796,147,82.0,539.0
+Anxiety and Stress,Sertraline,7.4575471698113205,212,29.0,609.5
+Anxiety and Stress,Venlafaxine,7.294117647058823,68,19.5,470.0
+Anxiety and Stress,Zoloft,7.877551020408164,49,30.0,501.0
+Bipolar Disorde,Abilify,6.173333333333333,150,19.0,366.0
+Bipolar Disorde,Aripiprazole,5.734939759036145,166,17.0,388.5
+Bipolar Disorde,Armodafinil,9.555555555555555,9,32.0,561.0
+Bipolar Disorde,Asenapine,7.37037037037037,135,23.0,574.0
+Bipolar Disorde,Bupropion,6.65625,32,24.0,497.5
+Bipolar Disorde,Carbamazepine,6.39622641509434,53,16.0,316.0
+Bipolar Disorde,Cariprazine,6.703703703703703,54,18.0,421.0
+Bipolar Disorde,Citalopram,7.857142857142857,7,11.0,229.0
+Bipolar Disorde,Clonazepam,8.36,50,32.0,220.5
+Bipolar Disorde,Clonidine,7.0,5,9.0,340.0
+Bipolar Disorde,Cymbalta,6.95,20,26.5,391.0
+Bipolar Disorde,Depakote,6.064516129032258,93,35.0,459.0
+Bipolar Disorde,Depakote ER,7.3,20,11.0,453.5
+Bipolar Disorde,Desvenlafaxine,7.714285714285714,7,5.0,576.0
+Bipolar Disorde,Divalproex sodium,6.28125,128,29.0,462.0
+Bipolar Disorde,Duloxetine,6.454545454545454,22,22.5,456.5
+Bipolar Disorde,Effexor,8.0,13,26.0,129.0
+Bipolar Disorde,Effexor XR,6.545454545454546,11,17.0,250.0
+Bipolar Disorde,Epitol,7.888888888888889,9,17.0,350.0
+Bipolar Disorde,Escitalopram,6.931034482758621,29,21.0,199.0
+Bipolar Disorde,Fluoxetine / olanzapine,8.318181818181818,22,24.0,296.5
+Bipolar Disorde,Gabapentin,8.515625,64,51.0,444.5
+Bipolar Disorde,Geodon,5.724770642201835,109,22.0,448.0
+Bipolar Disorde,Iloperidone,8.555555555555555,9,3.0,502.0
+Bipolar Disorde,Klonopin,8.68421052631579,38,39.0,243.5
+Bipolar Disorde,Lamictal,8.28,300,43.0,484.5
+Bipolar Disorde,Lamotrigine,8.27832512315271,406,34.0,483.0
+Bipolar Disorde,Latuda,6.822222222222222,270,35.5,503.5
+Bipolar Disorde,Levetiracetam,7.4,5,10.0,418.0
+Bipolar Disorde,Lexapro,6.894736842105263,19,21.0,221.0
+Bipolar Disorde,Lithium,7.6911764705882355,136,31.0,438.5
+Bipolar Disorde,Lithobid,7.4,10,31.0,150.0
+Bipolar Disorde,Lurasidone,6.866425992779783,277,36.0,538.0
+Bipolar Disorde,Neurontin,8.666666666666666,6,77.0,188.0
+Bipolar Disorde,Nuvigil,9.666666666666666,6,30.0,490.5
+Bipolar Disorde,Olanzapine,6.5607476635514015,107,25.0,363.0
+Bipolar Disorde,Oxcarbazepine,8.093333333333334,75,31.0,479.0
+Bipolar Disorde,Paliperidone,6.933333333333334,15,7.0,510.0
+Bipolar Disorde,Perphenazine,7.4,5,16.0,143.0
+Bipolar Disorde,Pristiq,8.166666666666666,6,21.5,246.0
+Bipolar Disorde,Quetiapine,7.2312925170068025,294,20.0,471.5
+Bipolar Disorde,Risperdal,7.0,41,37.0,323.0
+Bipolar Disorde,Risperidone,6.333333333333333,69,20.0,323.0
+Bipolar Disorde,Saphris,7.053030303030303,132,22.5,566.0
+Bipolar Disorde,Seroquel,7.141414141414141,198,25.0,410.0
+Bipolar Disorde,Seroquel XR,7.725806451612903,62,20.0,524.5
+Bipolar Disorde,Sertraline,7.433333333333334,30,12.5,386.0
+Bipolar Disorde,Symbyax,8.227272727272727,22,28.0,300.5
+Bipolar Disorde,Tegretol,7.607142857142857,28,52.5,360.5
+Bipolar Disorde,Topamax,6.967741935483871,31,68.0,445.0
+Bipolar Disorde,Topiramate,7.82089552238806,67,48.0,579.0
+Bipolar Disorde,Trileptal,8.608695652173912,23,59.0,367.0
+Bipolar Disorde,Valproic acid,6.666666666666667,6,14.5,302.0
+Bipolar Disorde,Venlafaxine,6.864864864864865,37,19.0,348.0
+Bipolar Disorde,Vraylar,6.333333333333333,42,18.0,421.5
+Bipolar Disorde,Wellbutrin,6.0,5,36.0,294.0
+Bipolar Disorde,Ziprasidone,5.336283185840708,113,19.0,452.0
+Bipolar Disorde,Zoloft,7.625,8,18.0,205.5
+Bipolar Disorde,Zyprexa,6.563380281690141,71,30.0,307.0
+Bipolar Disorde,Zyprexa Zydis,8.0,5,15.0,200.0
+Birth Control,Alesse,5.434782608695652,92,5.0,554.5
+Birth Control,Altavera,6.428571428571429,7,2.0,546.0
+Birth Control,Alyacen 1 / 35,4.666666666666667,6,1.5,464.5
+Birth Control,Amethia,6.625,8,1.5,669.0
+Birth Control,Apri,5.552380952380952,210,4.0,459.0
+Birth Control,Ashlyna,4.133333333333334,15,1.0,459.0
+Birth Control,Aubra,5.628205128205129,78,2.0,484.0
+Birth Control,Aviane,6.616438356164384,219,4.0,490.0
+Birth Control,Azurette,6.75,12,3.5,422.0
+Birth Control,Beyaz,7.0,59,8.0,496.0
+Birth Control,Blisovi 24 Fe,3.1123595505617976,89,4.0,552.0
+Birth Control,Blisovi Fe 1 / 20,3.4693877551020407,49,1.0,516.0
+Birth Control,Camila,4.615384615384615,26,11.5,541.0
+Birth Control,Camrese,5.192982456140351,57,4.0,551.0
+Birth Control,Chateal,6.135922330097087,103,3.0,602.0
+Birth Control,Copper,7.230642504118616,607,5.0,699.0
+Birth Control,Cryselle,5.883116883116883,77,6.0,497.0
+Birth Control,Cyclafem 1 / 35,6.333333333333333,6,0.0,352.0
+Birth Control,Cyclessa,4.6,5,2.0,357.0
+Birth Control,Cyred,6.6,5,1.0,255.0
+Birth Control,Depo-Provera,5.446764091858038,479,5.0,568.0
+Birth Control,Desogen,6.529411764705882,17,7.0,349.0
+Birth Control,Desogestrel / ethinyl estradiol,5.676113360323886,494,4.0,466.0
+Birth Control,Dienogest / estradiol,6.625,24,6.0,380.0
+Birth Control,Drospirenone / ethinyl estradiol,5.96360153256705,522,5.0,512.5
+Birth Control,Drospirenone / ethinyl estradiol / levomefolate calcium,6.513274336283186,113,6.0,491.0
+Birth Control,Errin,5.0,23,7.0,456.0
+Birth Control,Estarylla,3.4444444444444446,63,4.0,515.0
+Birth Control,Ethinyl estradiol / ethynodiol,5.909090909090909,33,4.0,494.0
+Birth Control,Ethinyl estradiol / etonogestrel,6.632329635499207,631,5.0,582.0
+Birth Control,Ethinyl estradiol / levonorgestrel,5.903125,1600,4.0,509.0
+Birth Control,Ethinyl estradiol / norelgestromin,6.718498659517426,373,6.0,558.0
+Birth Control,Ethinyl estradiol / norethindrone,5.658536585365853,2337,5.0,534.0
+Birth Control,Ethinyl estradiol / norgestimate,5.9335443037974684,1580,5.0,498.0
+Birth Control,Ethinyl estradiol / norgestrel,5.669491525423729,118,5.0,502.0
+Birth Control,Etonogestrel,5.808992154496077,3314,4.0,584.5
+Birth Control,Falmina,4.916666666666667,24,3.0,675.0
+Birth Control,Femcon Fe,8.166666666666666,6,5.0,298.5
+Birth Control,Generess Fe,6.884615384615385,104,8.0,558.5
+Birth Control,Gianvi,6.223684210526316,76,6.0,567.0
+Birth Control,Gildess Fe 1 / 20,4.588235294117647,153,4.0,477.0
+Birth Control,Gildess Fe 1.5 / 30,4.888888888888889,18,5.0,622.0
+Birth Control,Implanon,6.073059360730594,1095,4.0,549.0
+Birth Control,Jolessa,5.619047619047619,63,5.0,460.0
+Birth Control,Jolivette,5.701754385964913,57,10.0,559.0
+Birth Control,Junel 1 / 20,6.666666666666667,6,0.5,452.5
+Birth Control,Junel Fe 1 / 20,5.436781609195402,174,6.0,503.0
+Birth Control,Junel Fe 1.5 / 30,5.590909090909091,22,2.0,482.0
+Birth Control,Kariva,5.963636363636364,55,5.0,536.0
+Birth Control,Kyleena,7.4635761589403975,151,2.0,702.0
+Birth Control,Lessina,4.777777777777778,9,3.0,518.0
+Birth Control,Levlen,5.0,8,7.5,370.0
+Birth Control,Levonorgestrel,7.061061531235322,2129,4.0,674.0
+Birth Control,Levora,6.6947368421052635,95,4.0,517.0
+Birth Control,Liletta,5.952153110047847,209,3.0,653.0
+Birth Control,Lo / Ovral,4.125,8,1.5,308.0
+Birth Control,Lo / Ovral-28,5.8,5,4.0,207.0
+Birth Control,Lo Loestrin Fe,6.053973013493254,667,7.0,560.0
+Birth Control,LoSeasonique,5.435897435897436,39,4.0,482.0
+Birth Control,Loestrin 21 1 / 20,5.0,11,5.0,521.0
+Birth Control,Loestrin 24 Fe,6.521739130434782,276,3.0,547.0
+Birth Control,Loryna,5.666666666666667,18,3.0,622.5
+Birth Control,Lutera,6.584615384615384,195,6.0,543.0
+Birth Control,Lybrel,7.888888888888889,9,17.0,372.0
+Birth Control,Lyza,6.340909090909091,44,8.0,520.5
+Birth Control,Marlissa,5.5,6,2.5,584.5
+Birth Control,Medroxyprogesterone,5.51593625498008,502,5.0,568.0
+Birth Control,Microgestin 1 / 20,6.964285714285714,28,4.0,512.0
+Birth Control,Microgestin Fe 1 / 20,5.74922600619195,323,5.0,534.0
+Birth Control,Microgestin Fe 1.5 / 30,6.309523809523809,42,4.0,666.0
+Birth Control,Minastrin 24 Fe,5.108974358974359,156,6.0,551.0
+Birth Control,Mircette,4.0,5,4.0,539.0
+Birth Control,Mirena,6.957512953367876,965,6.0,613.0
+Birth Control,Mono-Linyah,6.333333333333333,6,5.0,524.0
+Birth Control,Mononessa,6.2772277227722775,101,5.0,509.0
+Birth Control,Natazia,6.758620689655173,29,7.0,408.0
+Birth Control,Necon 1 / 35,6.357142857142857,14,8.5,478.5
+Birth Control,Nexplanon,5.679851093531875,2149,4.0,604.0
+Birth Control,Nikki,4.2,5,3.0,410.0
+Birth Control,Nora-Be,5.173076923076923,52,9.0,559.0
+Birth Control,Norethindrone,5.328402366863905,338,8.0,500.0
+Birth Control,Nortrel 1 / 35,4.833333333333333,12,1.5,612.0
+Birth Control,NuvaRing,6.743548387096774,620,5.0,580.0
+Birth Control,Ocella,6.294117647058823,68,5.0,416.5
+Birth Control,Orsythia,5.594405594405594,143,7.0,503.0
+Birth Control,Ortho Cyclen,6.606060606060606,33,11.0,519.0
+Birth Control,Ortho Evra,7.470319634703197,219,8.0,540.0
+Birth Control,Ortho Micronor,5.8,50,12.5,438.5
+Birth Control,Ortho Tri-Cyclen,5.793103448275862,87,7.0,500.0
+Birth Control,Ortho Tri-Cyclen Lo,6.58659217877095,179,8.0,532.0
+Birth Control,Ortho-Cept,7.2727272727272725,11,2.0,307.0
+Birth Control,ParaGard,6.559782608695652,368,6.0,699.5
+Birth Control,Portia,5.74,50,4.0,433.5
+Birth Control,Previfem,5.090909090909091,11,2.0,432.0
+Birth Control,Quasense,5.48,25,3.0,593.0
+Birth Control,Reclipsen,5.837837837837838,111,5.0,539.0
+Birth Control,Safyral,6.093023255813954,43,5.0,445.0
+Birth Control,Seasonale,5.95,20,5.5,439.5
+Birth Control,Seasonique,6.090225563909774,133,6.0,453.0
+Birth Control,Sharobel,5.2,10,4.0,682.0
+Birth Control,Skyla,7.255474452554744,822,3.0,718.5
+Birth Control,Sprintec,6.168981481481482,432,5.0,485.5
+Birth Control,Sronyx,5.575,80,5.0,390.5
+Birth Control,Tarina Fe 1 / 20,5.0476190476190474,21,2.0,602.0
+Birth Control,Taytulla,4.6875,48,3.0,611.5
+Birth Control,Tri-Estarylla,5.142857142857143,7,0.0,671.0
+Birth Control,Tri-Linyah,4.625,8,2.5,445.5
+Birth Control,Tri-Lo-Sprintec,4.511627906976744,43,3.0,600.0
+Birth Control,Tri-Previfem,4.965116279069767,86,4.0,477.0
+Birth Control,Tri-Sprintec,6.178988326848249,257,5.0,516.0
+Birth Control,TriNessa,6.267015706806283,191,5.0,525.0
+Birth Control,TriNessa Lo,4.571428571428571,7,2.0,250.0
+Birth Control,Trivora,7.142857142857143,7,6.0,237.0
+Birth Control,Velivet,5.85,20,3.0,506.5
+Birth Control,Vienva,4.833333333333333,12,2.5,495.0
+Birth Control,Viorele,5.076923076923077,26,5.0,530.0
+Birth Control,Xulane,5.9937106918239,159,4.0,532.0
+Birth Control,Yasmin,5.738095238095238,84,9.0,545.0
+Birth Control,Yaz,5.74468085106383,188,6.0,523.5
+Birth Control,Zarah,6.583333333333333,60,4.0,559.0
+Birth Control,Zovia,5.666666666666667,30,5.0,505.0
+Birth Control,Zovia 1 / 35,6.2,5,3.0,662.0
+Bowel Preparation,Bisacodyl,5.925,40,8.5,411.5
+Bowel Preparation,Citric acid / magnesium oxide / sodium picosulfate,6.135802469135802,81,7.0,619.0
+Bowel Preparation,Dulcolax,4.846153846153846,26,10.5,457.0
+Bowel Preparation,GaviLyte-G,9.0,7,7.0,462.0
+Bowel Preparation,GoLYTELY,6.4,15,12.0,358.0
+Bowel Preparation,Magnesium sulfate / potassium sulfate / sodium sulfate,7.5584,625,13.0,604.0
+Bowel Preparation,MiraLax,3.8333333333333335,6,27.0,158.5
+Bowel Preparation,MoviPrep,6.99290780141844,141,15.0,500.0
+Bowel Preparation,Polyethylene glycol 3350,5.166666666666667,6,19.0,158.5
+Bowel Preparation,Polyethylene glycol 3350 with electrolytes,6.838383838383838,198,13.0,473.0
+Bowel Preparation,Prepopik,6.0,82,6.5,618.0
+Bowel Preparation,Sodium biphosphate / sodium phosphate,5.857142857142857,7,5.0,278.0
+Bowel Preparation,Suprep Bowel Prep Kit,7.463986599664992,597,13.0,615.0
+Chronic Pain,Acetaminophen / oxycodone,8.0,101,25.0,320.0
+Chronic Pain,Belbuca,3.6,35,17.0,717.0
+Chronic Pain,Buprenorphine,5.926470588235294,136,20.5,514.5
+Chronic Pain,Butrans,6.508474576271187,59,34.0,503.0
+Chronic Pain,Cymbalta,6.2063492063492065,63,51.0,396.0
+Chronic Pain,Dilaudid,8.93939393939394,33,44.0,273.0
+Chronic Pain,Duloxetine,6.333333333333333,66,46.0,499.0
+Chronic Pain,Duragesic,8.1,20,18.5,258.0
+Chronic Pain,Embeda,5.133333333333334,15,22.0,644.0
+Chronic Pain,Endocet,9.0,6,43.0,226.5
+Chronic Pain,Exalgo,8.3,20,40.5,610.5
+Chronic Pain,Fentanyl,8.105882352941176,85,25.0,584.0
+Chronic Pain,Fentanyl Transdermal System,7.724137931034483,29,43.0,558.0
+Chronic Pain,Hydromorphone,8.376811594202898,69,41.0,399.0
+Chronic Pain,Kadian,8.4,10,21.5,369.0
+Chronic Pain,MS Contin,8.181818181818182,33,51.0,390.0
+Chronic Pain,Methadone,8.977011494252874,87,56.0,591.0
+Chronic Pain,Methadone Diskets,9.714285714285714,7,59.0,349.0
+Chronic Pain,Morphine,7.639175257731959,97,24.0,390.0
+Chronic Pain,Morphine / naltrexone,4.695652173913044,23,22.0,454.0
+Chronic Pain,Naloxone / pentazocine,8.2,5,10.0,324.0
+Chronic Pain,OxyContin,7.882352941176471,51,54.0,440.0
+Chronic Pain,Oxycodone,7.98876404494382,178,30.5,402.0
+Chronic Pain,Percocet,8.588235294117647,17,56.0,270.0
+Chronic Pain,Roxicodone,9.19047619047619,21,58.0,407.0
+Chronic Pain,Subutex,8.9,10,36.5,261.5
+Chronic Pain,Tramadol,6.158415841584159,101,22.0,326.0
+Chronic Pain,Ultram,5.111111111111111,18,31.0,279.0
+Chronic Pain,Ultram ODT,5.8,5,27.0,379.0
+Chronic Pain,Xtampza ER,5.3,10,4.0,380.0
+Constipation,Bisacodyl,5.7105263157894735,456,7.0,538.0
+Constipation,Correctol,4.923076923076923,13,10.0,282.0
+Constipation,Docusate,6.666666666666667,12,15.0,338.5
+Constipation,Dulcolax,5.717808219178083,365,9.0,562.0
+Constipation,Dulcolax Laxative,7.2727272727272725,22,4.0,553.5
+Constipation,Fleet Enema,9.214285714285714,14,10.0,316.0
+Constipation,Linaclotide,6.777777777777778,36,24.0,345.0
+Constipation,Linzess,7.194444444444445,36,27.5,423.0
+Constipation,Magnesium citrate,9.06060606060606,165,29.0,547.0
+Constipation,Magnesium hydroxide,8.71111111111111,90,22.5,475.0
+Constipation,Magnesium oxide,9.428571428571429,7,46.0,409.0
+Constipation,Metamucil,8.5,6,16.5,222.0
+Constipation,Milk of Magnesia,8.75,8,6.0,650.5
+Constipation,MiraLax,9.013698630136986,73,52.0,457.0
+Constipation,Phillips' Milk of Magnesia,8.746478873239436,71,24.0,477.0
+Constipation,Polyethylene glycol 3350,8.835051546391753,97,44.0,457.0
+Constipation,Psyllium,8.5,6,16.5,222.0
+Constipation,Senna,6.291666666666667,48,8.0,412.0
+Constipation,Senokot,4.882352941176471,17,19.0,364.0
+Constipation,Sodium biphosphate / sodium phosphate,9.478260869565217,23,9.0,371.0
+Depression,Abilify,6.591549295774648,142,58.0,379.5
+Depression,Alprazolam,9.081967213114755,61,65.0,321.0
+Depression,Amitriptyline,8.552631578947368,38,59.0,397.0
+Depression,Anafranil,8.4,5,37.0,461.0
+Depression,Aripiprazole,6.973509933774834,151,55.0,367.0
+Depression,Armodafinil,6.846153846153846,13,23.0,435.0
+Depression,Brexpiprazole,8.235294117647058,17,21.0,452.0
+Depression,Budeprion SR,8.4,5,7.0,603.0
+Depression,Budeprion XL,7.333333333333333,12,10.0,317.0
+Depression,Bupropion,7.358834244080145,549,39.0,569.0
+Depression,Celexa,7.361990950226244,221,33.0,498.0
+Depression,Citalopram,7.56701030927835,388,23.0,507.5
+Depression,Clomipramine,9.181818181818182,11,25.0,515.0
+Depression,Cymbalta,6.323432343234323,303,31.0,464.0
+Depression,Deplin,7.489795918367347,49,78.0,581.0
+Depression,Desipramine,9.857142857142858,7,17.0,400.0
+Depression,Desvenlafaxine,7.239130434782608,414,23.0,504.0
+Depression,Doxepin,7.636363636363637,11,39.0,331.0
+Depression,Duloxetine,6.548780487804878,328,31.0,457.5
+Depression,Effexor,5.845360824742268,194,28.0,542.0
+Depression,Effexor XR,7.56390977443609,133,31.0,512.0
+Depression,Elavil,8.222222222222221,9,102.0,460.0
+Depression,Emsam,8.533333333333333,15,62.0,646.0
+Depression,Escitalopram,7.613157894736842,380,29.0,518.0
+Depression,Fetzima,4.621621621621622,37,29.0,525.0
+Depression,Fluoxetine,7.228476821192053,302,29.0,514.5
+Depression,Fluoxetine / olanzapine,9.153846153846153,13,28.0,465.0
+Depression,Fluvoxamine,6.75,12,11.5,174.5
+Depression,Imipramine,6.454545454545454,11,10.0,430.0
+Depression,L-methylfolate,8.06060606060606,66,55.5,627.5
+Depression,Lamotrigine,8.105263157894736,57,32.0,538.0
+Depression,Levomilnacipran,4.92,50,27.0,597.5
+Depression,Lexapro,7.46078431372549,306,35.0,504.5
+Depression,Lisdexamfetamine,6.8,5,1.0,471.0
+Depression,Lithium,5.866666666666666,15,15.0,541.0
+Depression,Methylphenidate,9.16,25,62.0,449.0
+Depression,Mirtazapine,7.248780487804878,205,28.0,496.0
+Depression,Modafinil,7.961538461538462,26,30.5,477.5
+Depression,Nardil,8.64,25,46.0,373.0
+Depression,Nefazodone,8.9375,16,23.5,431.0
+Depression,Niacin,9.857142857142858,14,81.0,622.5
+Depression,Nortriptyline,6.882352941176471,17,24.0,586.0
+Depression,Nuvigil,6.909090909090909,11,36.0,342.0
+Depression,Olanzapine,6.196078431372549,51,31.0,374.0
+Depression,Parnate,8.763157894736842,38,31.0,532.5
+Depression,Paroxetine,6.661764705882353,136,17.0,486.5
+Depression,Paxil,6.938775510204081,98,31.0,467.5
+Depression,Paxil CR,6.5,10,15.0,298.5
+Depression,Phenelzine,9.076923076923077,26,42.5,436.0
+Depression,Pristiq,7.188995215311005,418,22.0,512.0
+Depression,Prozac,7.2439024390243905,205,46.0,509.0
+Depression,Quetiapine,6.988505747126437,87,28.0,417.0
+Depression,Remeron,7.961038961038961,77,81.0,465.0
+Depression,Remeron SolTab,8.0,5,16.0,372.0
+Depression,Rexulti,7.4375,16,28.5,443.0
+Depression,Risperdal,6.2,5,67.0,245.0
+Depression,Risperidone,6.470588235294118,17,24.0,409.0
+Depression,S-adenosylmethionine,8.4,5,6.0,751.0
+Depression,Selegiline,8.333333333333334,21,57.0,448.0
+Depression,Seroquel,7.0,19,25.0,353.0
+Depression,Seroquel XR,7.314285714285714,35,47.0,403.0
+Depression,Sertraline,7.167755991285403,459,29.0,524.0
+Depression,Serzone,9.8,5,61.0,278.0
+Depression,St. john's wort,8.767441860465116,43,63.0,695.0
+Depression,Symbyax,8.846153846153847,13,30.0,337.0
+Depression,Tramadol,9.288461538461538,52,66.0,610.5
+Depression,Tranylcypromine,8.526315789473685,38,29.5,496.5
+Depression,Trazodone,7.175438596491228,57,57.0,388.0
+Depression,Trintellix,5.995884773662551,243,50.0,471.0
+Depression,Venlafaxine,6.478260869565218,437,22.0,522.0
+Depression,Viibryd,6.814035087719298,285,33.0,569.0
+Depression,Vilazodone,6.431746031746032,315,32.0,535.0
+Depression,Vortioxetine,5.881159420289855,345,34.0,517.0
+Depression,Wellbutrin,7.334782608695652,230,54.0,524.5
+Depression,Wellbutrin SR,6.867924528301887,53,41.0,534.0
+Depression,Wellbutrin XL,7.798657718120805,149,48.0,601.0
+Depression,Xanax,9.166666666666666,42,68.0,383.0
+Depression,Zoloft,7.2811387900355875,281,46.0,505.0
+Depression,Zyprexa,5.785714285714286,28,43.5,242.0
+"Diabetes, Type 2",Actos,4.863636363636363,22,34.5,259.0
+"Diabetes, Type 2",Afrezza,7.105263157894737,19,16.0,120.0
+"Diabetes, Type 2",Albiglutide,4.111111111111111,9,4.0,287.0
+"Diabetes, Type 2",Amaryl,7.9,10,74.0,230.0
+"Diabetes, Type 2",Bydureon,7.0588235294117645,136,19.5,497.5
+"Diabetes, Type 2",Byetta,8.176470588235293,51,29.0,356.0
+"Diabetes, Type 2",Canagliflozin,5.97945205479452,146,28.5,465.5
+"Diabetes, Type 2",Chromium picolinate,9.333333333333334,6,112.5,284.5
+"Diabetes, Type 2",Colesevelam,3.6,5,17.0,60.0
+"Diabetes, Type 2",Dapagliflozin,4.48,50,15.0,313.0
+"Diabetes, Type 2",Dulaglutide,5.965367965367966,231,18.0,523.0
+"Diabetes, Type 2",Empagliflozin,7.097560975609756,41,27.0,510.0
+"Diabetes, Type 2",Empagliflozin / linagliptin,6.0,7,12.0,307.0
+"Diabetes, Type 2",Exenatide,7.197916666666667,192,21.5,433.0
+"Diabetes, Type 2",Farxiga,5.025,40,17.0,313.0
+"Diabetes, Type 2",Glimepiride,7.666666666666667,33,40.0,316.0
+"Diabetes, Type 2",Glipizide,6.724137931034483,29,66.0,237.0
+"Diabetes, Type 2",Glucophage,6.315789473684211,19,59.0,187.0
+"Diabetes, Type 2",Glucotrol,7.428571428571429,7,74.0,171.0
+"Diabetes, Type 2",Glyxambi,6.375,8,12.0,264.0
+"Diabetes, Type 2",Insulin aspart,7.333333333333333,6,4.5,143.0
+"Diabetes, Type 2",Insulin degludec,6.5,14,11.5,216.0
+"Diabetes, Type 2",Insulin detemir,7.071428571428571,14,6.5,103.5
+"Diabetes, Type 2",Insulin glargine,7.238095238095238,42,13.0,325.0
+"Diabetes, Type 2","Insulin inhalation, rapid acting",7.105263157894737,19,9.0,191.0
+"Diabetes, Type 2",Insulin lispro,6.571428571428571,7,4.0,153.0
+"Diabetes, Type 2",Invokana,6.111888111888112,143,29.0,465.0
+"Diabetes, Type 2",Janumet,6.076923076923077,26,36.5,336.5
+"Diabetes, Type 2",Januvia,5.74468085106383,47,46.0,349.0
+"Diabetes, Type 2",Jardiance,6.358974358974359,39,27.0,451.0
+"Diabetes, Type 2",Jentadueto,6.666666666666667,6,4.5,220.5
+"Diabetes, Type 2",Kombiglyze XR,5.111111111111111,9,2.0,276.0
+"Diabetes, Type 2",Lantus,6.933333333333334,15,25.0,334.0
+"Diabetes, Type 2",Lantus Solostar,7.75,12,13.0,337.0
+"Diabetes, Type 2",Levemir,7.0,14,10.0,203.5
+"Diabetes, Type 2",Linagliptin,4.333333333333333,18,29.0,249.0
+"Diabetes, Type 2",Liraglutide,7.722222222222222,270,21.0,454.5
+"Diabetes, Type 2",Metformin,6.209876543209877,81,35.0,394.0
+"Diabetes, Type 2",Metformin / sitagliptin,5.0,5,2.0,231.0
+"Diabetes, Type 2",Onglyza,6.545454545454546,11,36.0,347.0
+"Diabetes, Type 2",Pioglitazone,4.333333333333333,24,38.0,228.0
+"Diabetes, Type 2",Rosiglitazone,4.6,5,9.0,218.0
+"Diabetes, Type 2",Saxagliptin,6.1,10,34.5,336.0
+"Diabetes, Type 2",Sitagliptin,5.470588235294118,51,46.0,327.0
+"Diabetes, Type 2",Tanzeum,5.333333333333333,6,8.0,271.5
+"Diabetes, Type 2",Toujeo,5.555555555555555,9,8.0,328.0
+"Diabetes, Type 2",Tradjenta,4.380952380952381,21,26.0,282.0
+"Diabetes, Type 2",Tresiba,7.25,12,13.0,185.5
+"Diabetes, Type 2",Trulicity,5.8054298642533935,221,18.0,496.0
+"Diabetes, Type 2",Victoza,7.980392156862745,255,22.0,470.0
+Emergency Contraception,Aftera,6.661016949152542,59,4.0,466.0
+Emergency Contraception,EContra EZ,4.2,5,1.0,352.0
+Emergency Contraception,Levonorgestrel,8.472563472563472,1221,8.0,575.0
+Emergency Contraception,My Way,8.23076923076923,13,5.0,474.0
+Emergency Contraception,Next Choice,7.7,30,10.0,475.0
+Emergency Contraception,Plan B,8.663893510815308,601,8.0,595.0
+Emergency Contraception,Plan B One-Step,8.712264150943396,424,13.0,586.0
+Emergency Contraception,Ulipristal,6.9818181818181815,55,5.0,519.0
+Emergency Contraception,ella,6.980392156862745,51,6.0,519.0
+High Blood Pressure,Aliskiren,7.470588235294118,17,20.0,349.0
+High Blood Pressure,Amlodipine,4.875816993464053,153,51.0,376.0
+High Blood Pressure,Amlodipine / benazepril,6.04,25,24.0,167.0
+High Blood Pressure,Amlodipine / hydrochlorothiazide / olmesartan,7.7272727272727275,11,9.0,316.0
+High Blood Pressure,Amlodipine / olmesartan,8.735294117647058,34,25.5,304.0
+High Blood Pressure,Atenolol,6.693548387096774,62,32.0,293.0
+High Blood Pressure,Avapro,4.956521739130435,23,70.0,376.0
+High Blood Pressure,Azilsartan medoxomil,5.75,12,7.0,424.0
+High Blood Pressure,Azilsartan medoxomil / chlorthalidone,6.75,8,6.5,354.5
+High Blood Pressure,Azor,8.85,40,23.0,314.5
+High Blood Pressure,Benazepril,6.555555555555555,9,13.0,221.0
+High Blood Pressure,Benicar,7.363636363636363,55,40.0,356.0
+High Blood Pressure,Benicar HCT,6.764705882352941,17,14.0,473.0
+High Blood Pressure,Bisoprolol,9.4,5,40.0,218.0
+High Blood Pressure,Bisoprolol / hydrochlorothiazide,5.4375,16,8.5,272.5
+High Blood Pressure,Bystolic,6.616161616161616,99,40.0,527.0
+High Blood Pressure,Candesartan,4.642857142857143,14,23.0,137.5
+High Blood Pressure,Carvedilol,3.8214285714285716,28,49.0,383.5
+High Blood Pressure,Catapres-TTS,7.4,5,60.0,325.0
+High Blood Pressure,Chlorthalidone,4.4,5,17.0,262.0
+High Blood Pressure,Clonidine,6.636363636363637,33,53.0,352.0
+High Blood Pressure,Coreg,3.888888888888889,9,72.0,147.0
+High Blood Pressure,Cozaar,6.2727272727272725,33,102.0,301.0
+High Blood Pressure,Diltiazem,6.7894736842105265,19,40.0,235.0
+High Blood Pressure,Diovan,6.511627906976744,43,55.0,281.0
+High Blood Pressure,Diovan HCT,6.545454545454546,11,31.0,312.0
+High Blood Pressure,Doxazosin,7.333333333333333,9,22.0,327.0
+High Blood Pressure,Edarbi,6.181818181818182,11,11.0,399.0
+High Blood Pressure,Edarbyclor,7.125,8,6.5,291.5
+High Blood Pressure,Exforge,6.148148148148148,27,28.0,252.0
+High Blood Pressure,Furosemide,6.285714285714286,7,23.0,379.0
+High Blood Pressure,Hydralazine,3.3636363636363638,11,24.0,346.0
+High Blood Pressure,Hydrochlorothiazide,5.484848484848484,66,44.0,424.5
+High Blood Pressure,Hydrochlorothiazide / irbesartan,9.4,5,6.0,336.0
+High Blood Pressure,Hydrochlorothiazide / lisinopril,6.967741935483871,31,45.0,330.0
+High Blood Pressure,Hydrochlorothiazide / losartan,8.0,25,32.0,248.0
+High Blood Pressure,Hydrochlorothiazide / olmesartan,7.294117647058823,17,7.0,459.0
+High Blood Pressure,Hydrochlorothiazide / telmisartan,8.0,10,13.5,204.5
+High Blood Pressure,Hydrochlorothiazide / triamterene,5.6521739130434785,23,36.0,368.0
+High Blood Pressure,Hydrochlorothiazide / valsartan,6.714285714285714,14,33.5,220.0
+High Blood Pressure,Hyzaar,7.071428571428571,14,43.5,253.0
+High Blood Pressure,Inderal,4.833333333333333,6,44.5,262.0
+High Blood Pressure,Irbesartan,5.090909090909091,33,55.0,376.0
+High Blood Pressure,Lasix,6.8,5,26.0,164.0
+High Blood Pressure,Lisinopril,5.15530303030303,264,39.0,361.5
+High Blood Pressure,Lopressor,6.75,8,53.0,205.5
+High Blood Pressure,Losartan,5.524096385542169,166,49.0,355.0
+High Blood Pressure,Lotrel,6.285714285714286,14,31.0,163.5
+High Blood Pressure,Metoprolol,6.293478260869565,92,40.5,331.5
+High Blood Pressure,Metoprolol Tartrate,6.2,5,17.0,349.0
+High Blood Pressure,Micardis,6.764705882352941,17,49.0,323.0
+High Blood Pressure,Micardis HCT,7.111111111111111,9,13.0,215.0
+High Blood Pressure,Nebivolol,6.763636363636364,110,38.0,464.5
+High Blood Pressure,Nifedipine,5.9411764705882355,17,19.0,352.0
+High Blood Pressure,Norvasc,4.657894736842105,38,93.0,237.0
+High Blood Pressure,Olmesartan,7.597222222222222,72,36.0,352.0
+High Blood Pressure,Perindopril,6.222222222222222,9,15.0,228.0
+High Blood Pressure,Prazosin,4.333333333333333,6,13.5,191.5
+High Blood Pressure,Prinivil,6.142857142857143,7,52.0,93.0
+High Blood Pressure,Propranolol,6.571428571428571,14,28.5,290.5
+High Blood Pressure,Ramipril,6.4411764705882355,34,28.0,379.0
+High Blood Pressure,Spironolactone,5.777777777777778,18,30.5,436.5
+High Blood Pressure,Tekturna,7.3,20,19.5,269.0
+High Blood Pressure,Telmisartan,6.45,20,43.0,260.5
+High Blood Pressure,Tenormin,8.4,5,70.0,330.0
+High Blood Pressure,Terazosin,7.0,5,44.0,238.0
+High Blood Pressure,Toprol-XL,7.125,24,57.5,363.0
+High Blood Pressure,Tribenzor,7.357142857142857,14,6.0,324.0
+High Blood Pressure,Twynsta,8.833333333333334,6,11.0,186.5
+High Blood Pressure,Valsartan,5.7727272727272725,66,39.0,313.0
+High Blood Pressure,Valturna,6.428571428571429,7,4.0,203.0
+High Blood Pressure,Zestril,6.0,7,63.0,214.0
+High Blood Pressure,Ziac,5.7,10,9.0,287.0
+Insomnia,Acetaminophen / diphenhydramine,6.384615384615385,13,18.0,255.0
+Insomnia,Ambien,7.2972027972027975,286,20.5,383.5
+Insomnia,Ambien CR,7.044444444444444,45,24.0,449.0
+Insomnia,Amitriptyline,7.110091743119266,109,49.0,366.0
+Insomnia,Ativan,8.307692307692308,13,102.0,227.0
+Insomnia,Belsomra,3.7142857142857144,189,22.0,443.0
+Insomnia,Chloral hydrate,8.214285714285714,14,9.0,231.5
+Insomnia,Clonazepam,7.828571428571428,70,38.0,490.5
+Insomnia,Dalmane,8.375,8,34.5,533.0
+Insomnia,Desyrel,6.285714285714286,7,26.0,151.0
+Insomnia,Diphenhydramine,6.46875,64,9.0,247.0
+Insomnia,Diphenhydramine / naproxen,8.0,6,10.5,226.5
+Insomnia,Doxepin,6.446153846153846,130,32.0,295.5
+Insomnia,Doxylamine,6.625,72,26.0,392.0
+Insomnia,Edluar,8.714285714285714,7,9.0,395.0
+Insomnia,Elavil,7.9375,16,79.5,239.0
+Insomnia,Estazolam,9.363636363636363,11,19.0,215.0
+Insomnia,Eszopiclone,6.0,162,16.5,424.0
+Insomnia,Flurazepam,8.923076923076923,13,12.0,531.0
+Insomnia,Gabapentin,7.886363636363637,44,43.0,374.0
+Insomnia,Halcion,9.307692307692308,13,36.0,176.0
+Insomnia,Intermezzo,9.666666666666666,6,18.0,134.5
+Insomnia,Klonopin,9.076923076923077,13,96.0,559.0
+Insomnia,Lorazepam,8.26086956521739,46,73.5,337.5
+Insomnia,Lunesta,6.484375,128,20.0,400.0
+Insomnia,Melatonin,6.881188118811881,101,26.0,350.0
+Insomnia,Mirtazapine,7.2727272727272725,121,44.0,487.0
+Insomnia,Neurontin,8.2,5,101.0,161.0
+Insomnia,Nytol,6.6,5,4.0,70.0
+Insomnia,Olanzapine,7.6,20,25.0,311.5
+Insomnia,Quazepam,9.6,5,7.0,423.0
+Insomnia,Quetiapine,7.9267015706806285,191,30.0,433.0
+Insomnia,Ramelteon,4.7560975609756095,41,27.0,337.0
+Insomnia,Remeron,7.25,16,48.0,372.0
+Insomnia,Restoril,7.805555555555555,36,60.5,303.5
+Insomnia,Rozerem,4.930232558139535,43,30.0,320.0
+Insomnia,Seroquel,8.340425531914894,47,27.0,473.0
+Insomnia,Seroquel XR,8.0,5,36.0,311.0
+Insomnia,Silenor,6.7727272727272725,66,39.0,265.0
+Insomnia,Simply Sleep,4.8,5,9.0,186.0
+Insomnia,Sominex,7.277777777777778,18,28.0,264.5
+Insomnia,Somnote,9.5,6,13.5,213.0
+Insomnia,Sonata,6.741935483870968,31,41.0,338.0
+Insomnia,Suvorexant,3.7611940298507465,201,21.0,432.0
+Insomnia,Temazepam,6.775956284153006,183,23.0,354.0
+Insomnia,Trazodone,6.850785340314136,382,38.0,414.5
+Insomnia,Triazolam,9.423076923076923,26,24.5,226.0
+Insomnia,Tylenol PM,6.333333333333333,9,20.0,248.0
+Insomnia,Unisom SleepGels,5.125,8,7.5,272.0
+Insomnia,Unisom SleepTabs,6.708333333333333,24,42.0,356.5
+Insomnia,Zaleplon,5.181818181818182,55,16.0,260.0
+Insomnia,Zolpidem,7.314465408805032,477,15.0,360.0
+Insomnia,Zolpimist,7.6,5,4.0,200.0
+Insomnia,Zyprexa,7.166666666666667,12,47.5,447.5
+Major Depressive Disorde,Abilify,6.555555555555555,36,13.0,482.5
+Major Depressive Disorde,Aripiprazole,5.863636363636363,44,12.0,539.5
+Major Depressive Disorde,Brexpiprazole,6.102941176470588,68,38.5,498.0
+Major Depressive Disorde,Bupropion,7.0701754385964914,114,26.0,630.5
+Major Depressive Disorde,Cymbalta,5.774193548387097,31,16.0,485.0
+Major Depressive Disorde,Desvenlafaxine,5.230769230769231,26,10.5,566.5
+Major Depressive Disorde,Duloxetine,7.0606060606060606,33,19.0,537.0
+Major Depressive Disorde,Effexor,6.473684210526316,19,22.0,742.0
+Major Depressive Disorde,Effexor XR,6.864864864864865,37,19.0,534.0
+Major Depressive Disorde,Escitalopram,7.0,47,13.0,669.0
+Major Depressive Disorde,Fetzima,5.551020408163265,49,21.0,634.0
+Major Depressive Disorde,Fluoxetine,7.71875,32,16.5,631.0
+Major Depressive Disorde,Levomilnacipran,5.411764705882353,51,20.0,634.0
+Major Depressive Disorde,Lexapro,7.185185185185185,27,20.0,719.0
+Major Depressive Disorde,Mirtazapine,6.825,40,24.5,427.5
+Major Depressive Disorde,Olanzapine,6.2727272727272725,11,9.0,719.0
+Major Depressive Disorde,Paroxetine,6.533333333333333,15,8.0,421.0
+Major Depressive Disorde,Paxil,9.0,13,24.0,439.0
+Major Depressive Disorde,Pristiq,6.6923076923076925,26,10.5,624.5
+Major Depressive Disorde,Prozac,7.105263157894737,19,26.0,329.0
+Major Depressive Disorde,Quetiapine,6.0,17,7.0,489.0
+Major Depressive Disorde,Remeron,7.2727272727272725,11,50.0,553.0
+Major Depressive Disorde,Rexulti,6.754385964912281,57,41.0,490.0
+Major Depressive Disorde,Seroquel XR,6.666666666666667,6,16.0,522.0
+Major Depressive Disorde,Sertraline,6.910714285714286,56,11.0,589.5
+Major Depressive Disorde,Trazodone,7.0,12,25.0,254.0
+Major Depressive Disorde,Trintellix,6.298013245033113,151,31.0,489.0
+Major Depressive Disorde,Venlafaxine,6.797752808988764,89,13.0,633.0
+Major Depressive Disorde,Viibryd,5.328947368421052,76,21.5,553.0
+Major Depressive Disorde,Vilazodone,5.128205128205129,78,17.5,557.0
+Major Depressive Disorde,Vortioxetine,6.503105590062112,161,24.0,535.0
+Major Depressive Disorde,Wellbutrin,7.161290322580645,31,35.0,666.0
+Major Depressive Disorde,Wellbutrin SR,7.6923076923076925,13,36.0,465.0
+Major Depressive Disorde,Wellbutrin XL,7.055555555555555,36,37.0,618.5
+Major Depressive Disorde,Zoloft,7.127659574468085,47,16.0,565.0
+Major Depressive Disorde,Zyprexa,6.25,8,17.0,290.0
+Migraine,Acetaminophen / aspirin / caffeine,7.582278481012659,79,7.0,336.0
+Migraine,Almotriptan,8.789473684210526,19,7.0,213.0
+Migraine,Amerge,9.357142857142858,14,16.0,377.0
+Migraine,Aspirin / butalbital / caffeine,8.214285714285714,42,15.5,322.0
+Migraine,Axert,9.25,20,7.5,219.5
+Migraine,Botox,6.0,7,5.0,536.0
+Migraine,Butalbital Compound,9.444444444444445,9,18.0,144.0
+Migraine,Cafergot,8.6,5,10.0,421.0
+Migraine,Caffeine / ergotamine,9.0,15,8.0,476.0
+Migraine,Cambia,8.928571428571429,14,20.0,323.0
+Migraine,Cyclobenzaprine,6.133333333333334,15,28.0,133.0
+Migraine,Cyproheptadine,6.4,20,14.0,355.0
+Migraine,Diclofenac,8.238095238095237,21,18.0,345.0
+Migraine,Dihydroergotamine,7.277777777777778,18,5.5,446.5
+Migraine,Eletriptan,8.535714285714286,84,10.5,454.5
+Migraine,Excedrin,8.0,9,2.0,285.0
+Migraine,Fiorinal,8.25,36,20.0,417.5
+Migraine,Flexeril,7.0,8,35.0,294.5
+Migraine,Frova,9.185185185185185,27,8.0,358.0
+Migraine,Frovatriptan,9.222222222222221,27,6.0,437.0
+Migraine,Gabapentin,7.830508474576271,59,42.0,385.0
+Migraine,Imitrex,8.010309278350515,97,9.0,361.0
+Migraine,Imitrex Statdose,8.166666666666666,12,3.0,293.5
+Migraine,Maxalt,8.871428571428572,70,9.0,404.0
+Migraine,Maxalt-MLT,8.973684210526315,38,9.5,278.0
+Migraine,Methylergonovine,9.666666666666666,6,11.5,466.5
+Migraine,Metoclopramide,4.830508474576271,59,9.0,651.0
+Migraine,Migergot,10.0,5,8.0,286.0
+Migraine,Migranal,7.076923076923077,13,13.0,440.0
+Migraine,Naproxen / sumatriptan,8.857142857142858,63,6.0,340.0
+Migraine,Naratriptan,8.875,24,7.0,418.0
+Migraine,Neurontin,8.466666666666667,15,41.0,321.0
+Migraine,OnabotulinumtoxinA,6.125,8,5.0,563.5
+Migraine,Orphenadrine,6.6,5,19.0,426.0
+Migraine,Reglan,4.2368421052631575,38,12.5,607.0
+Migraine,Relpax,8.606382978723405,94,9.5,441.0
+Migraine,Rizatriptan,9.019867549668874,151,8.0,380.0
+Migraine,Sumatriptan,7.953051643192488,213,7.0,447.0
+Migraine,Sumavel DosePro,8.28,25,7.0,556.0
+Migraine,Treximet,9.017543859649123,57,7.0,393.0
+Migraine,Zolmitriptan,7.768115942028985,69,4.0,438.0
+Migraine,Zomig,7.595238095238095,42,7.0,425.0
+Migraine,Zomig-ZMT,7.7,10,4.0,504.0
+Migraine Prevention,Amitriptyline,7.845744680851064,188,26.0,461.0
+Migraine Prevention,Amlodipine,8.631578947368421,19,28.0,488.0
+Migraine Prevention,Atenolol,8.846153846153847,13,28.0,326.0
+Migraine Prevention,Baclofen,7.5,8,34.0,321.0
+Migraine Prevention,Botox,6.810344827586207,58,38.5,615.5
+Migraine Prevention,Clonazepam,7.545454545454546,11,26.0,345.0
+Migraine Prevention,Depakote,5.05,20,28.5,307.5
+Migraine Prevention,Depakote ER,6.923076923076923,13,29.0,425.0
+Migraine Prevention,Divalproex sodium,6.2,45,25.0,385.0
+Migraine Prevention,Elavil,7.962962962962963,27,32.0,383.0
+Migraine Prevention,Inderal,7.944444444444445,18,39.5,490.5
+Migraine Prevention,Inderal LA,6.0,5,17.0,196.0
+Migraine Prevention,Lamotrigine,8.0,8,12.0,402.5
+Migraine Prevention,Lisinopril,8.9,10,33.5,421.0
+Migraine Prevention,Metoprolol,8.1,10,26.5,492.0
+Migraine Prevention,Nadolol,7.3,10,21.0,254.0
+Migraine Prevention,Nortriptyline,8.163636363636364,110,31.0,564.0
+Migraine Prevention,OnabotulinumtoxinA,7.137931034482759,58,38.0,627.0
+Migraine Prevention,Pregabalin,8.25,8,35.0,389.5
+Migraine Prevention,Propranolol,7.650943396226415,106,24.0,485.0
+Migraine Prevention,Topamax,6.346846846846847,222,26.0,534.0
+Migraine Prevention,Topiramate,6.138972809667674,331,18.0,585.0
+Migraine Prevention,Verapamil,8.233333333333333,30,43.0,469.0
+Migraine Prevention,Zonegran,7.545454545454546,11,44.0,461.0
+Migraine Prevention,Zonisamide,6.75,20,24.5,419.0
+Obesity,Adipex-P,8.923076923076923,65,43.0,497.0
+Obesity,Alli,6.450980392156863,51,59.0,413.0
+Obesity,Belviq,7.994475138121547,181,43.0,445.0
+Obesity,Benzphetamine,7.555555555555555,9,16.0,246.0
+Obesity,Bontril Slow Release,7.352941176470588,17,55.0,409.0
+Obesity,Bupropion,8.2,5,62.0,70.0
+Obesity,Bupropion / naltrexone,7.075221238938053,678,20.0,548.5
+Obesity,Chorionic gonadotropin (hcg),7.285714285714286,7,17.0,332.0
+Obesity,Contrave,6.989214175654854,649,20.0,544.0
+Obesity,Didrex,8.333333333333334,6,33.0,219.0
+Obesity,Diethylpropion,9.30952380952381,84,36.5,475.5
+Obesity,Liraglutide,7.996794871794871,312,20.5,500.5
+Obesity,Lorcaserin,8.2,185,42.0,421.0
+Obesity,Meridia,8.146341463414634,41,23.0,352.0
+Obesity,Orlistat,7.627450980392157,153,44.0,418.0
+Obesity,Phendimetrazine,8.415730337078651,89,37.0,481.0
+Obesity,Phentermine,8.69078947368421,304,15.0,525.0
+Obesity,Phentermine / topiramate,8.454545454545455,110,40.5,539.0
+Obesity,Qsymia,8.038095238095238,105,43.0,497.0
+Obesity,Saxenda,7.828,250,21.0,499.0
+Obesity,Tenuate,9.228571428571428,35,50.0,519.0
+Obesity,Tenuate Dospan,9.2,5,57.0,194.0
+Obesity,Topamax,7.458333333333333,24,105.5,528.5
+Obesity,Topiramate,7.62,100,61.5,577.5
+Obesity,Victoza,8.863636363636363,22,73.5,595.5
+Obesity,Xenical,8.53968253968254,63,75.0,447.0
+Pain,Acetaminophen,7.761904761904762,21,10.0,124.0
+Pain,Acetaminophen / caffeine / dihydrocodeine,8.357142857142858,14,6.0,325.0
+Pain,Acetaminophen / codeine,4.946808510638298,94,14.0,252.5
+Pain,Acetaminophen / hydrocodone,7.975903614457831,332,16.0,297.0
+Pain,Acetaminophen / oxycodone,8.546184738955823,249,16.0,263.0
+Pain,Acetaminophen / phenyltoloxamine,9.0,7,5.0,128.0
+Pain,Acetaminophen / propoxyphene,7.346153846153846,52,14.0,174.0
+Pain,Acetaminophen / tramadol,7.1923076923076925,26,40.0,327.5
+Pain,Aleve,8.272727272727273,11,13.0,274.0
+Pain,Amitriptyline,8.125,112,70.0,435.0
+Pain,Aspirin,7.8,5,10.0,178.0
+Pain,Aspirin / butalbital / caffeine,9.714285714285714,7,13.0,233.0
+Pain,Avinza,8.31578947368421,19,17.0,488.0
+Pain,Buprenorphine,7.561643835616438,73,45.0,592.0
+Pain,Butorphanol,9.380952380952381,21,22.0,544.0
+Pain,Butrans,7.291666666666667,48,66.0,602.5
+Pain,Capsaicin,6.75,12,14.0,385.0
+Pain,Celebrex,8.102564102564102,39,46.0,292.0
+Pain,Celecoxib,7.5,42,40.5,332.0
+Pain,Codeine,7.681818181818182,22,16.5,201.5
+Pain,Cymbalta,7.625,32,32.0,442.5
+Pain,Darvon,8.2,5,4.0,430.0
+Pain,Demerol,9.416666666666666,36,33.5,298.0
+Pain,Diclofenac,7.820754716981132,212,21.0,350.0
+Pain,Dilaudid,8.484276729559749,159,18.0,354.0
+Pain,Diphenhydramine / naproxen,6.75,8,6.0,500.5
+Pain,Dolophine,9.0,5,33.0,362.0
+Pain,Duloxetine,7.574468085106383,47,31.0,428.0
+Pain,Duragesic,8.225806451612904,31,35.0,290.0
+Pain,Elavil,7.681818181818182,22,142.5,328.5
+Pain,Embeda,6.454545454545454,11,36.0,346.0
+Pain,Endocet,7.576923076923077,26,22.5,164.5
+Pain,Etodolac,7.3076923076923075,26,21.0,183.0
+Pain,Exalgo,7.333333333333333,6,41.0,414.5
+Pain,Fentanyl,8.575221238938052,113,18.0,420.0
+Pain,Fentanyl Transdermal System,8.4375,16,50.5,645.5
+Pain,Flector Patch,7.351351351351352,37,14.0,307.0
+Pain,Gabapentin,6.4772727272727275,176,43.0,435.0
+Pain,Hydrocodone,5.762886597938144,97,28.0,453.0
+Pain,Hydrocodone / ibuprofen,8.555555555555555,45,13.0,262.0
+Pain,Hydromorphone,8.133689839572192,187,17.0,330.0
+Pain,Hydroxyzine,5.4,10,41.0,184.5
+Pain,Hysingla ER,4.176470588235294,34,35.5,506.0
+Pain,Ibuprofen,8.695652173913043,23,8.0,182.0
+Pain,Indomethacin,6.555555555555555,9,8.0,254.0
+Pain,Kadian,8.0,20,33.5,378.0
+Pain,Ketamine,8.0,6,22.0,377.0
+Pain,Ketoprofen,9.75,8,8.5,287.5
+Pain,Ketorolac,7.5285714285714285,140,11.0,314.0
+Pain,Levorphanol,8.11111111111111,9,35.0,289.0
+Pain,Lidocaine,5.117647058823529,68,16.5,397.5
+Pain,Lidoderm,6.428571428571429,28,29.5,430.5
+Pain,Lodine,9.2,5,59.0,163.0
+Pain,Lortab,8.107692307692307,65,15.0,210.0
+Pain,Lyrica,7.711864406779661,59,38.0,334.0
+Pain,MS Contin,8.529411764705882,34,46.0,390.5
+Pain,Meperidine,9.272727272727273,44,30.0,285.0
+Pain,Meperidine / promethazine,9.333333333333334,9,12.0,319.0
+Pain,Methadone,8.743362831858407,113,29.0,367.0
+Pain,Methadose,9.625,8,39.0,315.5
+Pain,Morphine,8.025423728813559,118,26.0,368.5
+Pain,Morphine / naltrexone,7.857142857142857,7,40.0,424.0
+Pain,Nalbuphine,7.545454545454546,22,15.5,358.5
+Pain,Naloxone / pentazocine,6.583333333333333,12,26.5,292.5
+Pain,Naproxen,6.795918367346939,49,10.0,167.0
+Pain,Neurontin,6.214285714285714,28,52.5,401.5
+Pain,Norco,7.944444444444445,108,30.5,298.0
+Pain,Nortriptyline,6.983333333333333,60,100.0,442.0
+Pain,Nubain,8.11111111111111,18,13.5,324.0
+Pain,Nucynta,6.451219512195122,164,30.5,420.5
+Pain,Nucynta ER,7.5625,32,48.0,505.0
+Pain,Opana,7.765625,64,35.5,405.5
+Pain,Opana ER,7.950819672131147,61,33.0,500.0
+Pain,OxyContin,8.798507462686567,134,40.5,369.0
+Pain,Oxycodone,8.857651245551601,281,26.0,323.0
+Pain,Oxymorphone,7.8161764705882355,136,28.0,437.0
+Pain,Panlor SS,9.4,5,8.0,311.0
+Pain,Pentazocine,5.166666666666667,6,4.0,111.5
+Pain,Percocet,8.884615384615385,130,18.5,335.5
+Pain,Piroxicam,7.4,5,8.0,419.0
+Pain,Pregabalin,7.6875,80,37.5,387.5
+Pain,Propoxyphene,8.0,15,6.0,233.0
+Pain,Reprexain,8.555555555555555,9,8.0,165.0
+Pain,Roxicet,8.0,13,13.0,267.0
+Pain,Roxicodone,8.8,20,36.5,301.5
+Pain,Sprix,8.625,8,14.5,363.0
+Pain,Stadol,8.411764705882353,17,30.0,464.0
+Pain,Sulindac,8.0,5,11.0,312.0
+Pain,Talwin,5.666666666666667,6,8.5,97.0
+Pain,Talwin Nx,6.625,8,41.0,292.5
+Pain,Tapentadol,6.333333333333333,216,30.0,430.0
+Pain,Toradol,7.518867924528302,106,15.0,313.0
+Pain,Toradol IV / IM,7.571428571428571,7,4.0,239.0
+Pain,Tramadol,6.509803921568627,357,18.0,347.0
+Pain,Trolamine salicylate,8.5,12,19.5,274.0
+Pain,Tylenol,6.6,5,18.0,99.0
+Pain,Tylenol with Codeine #3,5.305084745762712,59,18.0,266.0
+Pain,Tylox,9.0,7,8.0,245.0
+Pain,Ultracet,8.473684210526315,19,56.0,317.0
+Pain,Ultram,6.225,80,30.5,300.5
+Pain,Ultram ER,7.875,8,40.5,530.0
+Pain,Vicodin,7.9605263157894735,76,17.5,297.5
+Pain,Vicodin ES,9.166666666666666,6,15.0,392.0
+Pain,Vicodin HP,8.285714285714286,7,12.0,330.0
+Pain,Vicoprofen,8.066666666666666,30,13.0,220.0
+Pain,Vistaril,5.333333333333333,6,50.0,166.0
+Pain,Voltaren,8.1,30,24.0,252.5
+Pain,Voltaren Gel,7.837837837837838,74,30.0,418.0
+Pain,Zipsor,8.071428571428571,14,24.5,302.0
+Pain,Zohydro ER,8.5,28,37.5,575.5
+Pain,Zorvolex,7.625,8,20.0,429.5
+Panic Disorde,Alprazolam,9.172619047619047,168,35.0,404.5
+Panic Disorde,Anafranil,9.166666666666666,6,71.5,613.0
+Panic Disorde,Ativan,8.772727272727273,22,47.0,462.5
+Panic Disorde,BuSpar,5.72,25,56.0,467.0
+Panic Disorde,Bupropion,6.857142857142857,7,36.0,497.0
+Panic Disorde,Buspirone,5.791666666666667,48,24.5,537.0
+Panic Disorde,Celexa,8.0,8,44.0,380.5
+Panic Disorde,Citalopram,7.72093023255814,43,29.0,440.0
+Panic Disorde,Clomipramine,9.125,8,38.0,471.5
+Panic Disorde,Clonazepam,9.095238095238095,189,26.0,495.0
+Panic Disorde,Effexor XR,7.75,16,26.5,418.0
+Panic Disorde,Fluoxetine,8.162790697674419,43,24.0,612.0
+Panic Disorde,Imipramine,8.181818181818182,11,24.0,589.0
+Panic Disorde,Klonopin,9.0,113,48.0,448.0
+Panic Disorde,Lorazepam,8.951219512195122,41,39.0,499.0
+Panic Disorde,Paroxetine,7.734375,64,22.0,465.5
+Panic Disorde,Paxil,8.021739130434783,46,27.5,512.0
+Panic Disorde,Pristiq,7.833333333333333,6,8.0,562.5
+Panic Disorde,Propranolol,8.117647058823529,17,26.0,522.0
+Panic Disorde,Prozac,8.25,28,56.5,617.0
+Panic Disorde,Sertraline,7.932038834951456,206,29.0,633.0
+Panic Disorde,Venlafaxine,7.3478260869565215,23,17.0,500.0
+Panic Disorde,Xanax,9.186440677966102,118,48.5,382.0
+Panic Disorde,Xanax XR,9.076923076923077,13,40.0,515.0
+Panic Disorde,Zoloft,7.884146341463414,164,43.0,644.0
+Smoking Cessation,Bupropion,8.306122448979592,147,22.0,447.0
+Smoking Cessation,Chantix,8.883096366508688,633,16.0,497.0
+Smoking Cessation,Commit,8.928571428571429,14,12.0,552.5
+Smoking Cessation,Nicoderm CQ,9.153846153846153,26,25.5,510.5
+Smoking Cessation,Nicorette,8.4,5,24.0,317.0
+Smoking Cessation,Nicotine,8.238095238095237,84,17.5,440.5
+Smoking Cessation,Nicotrol Inhaler,8.071428571428571,14,31.5,432.5
+Smoking Cessation,Varenicline,8.840764331210192,785,16.0,506.0
+Smoking Cessation,Zyban,8.741379310344827,58,50.0,457.0
+Vaginal Yeast Infection,Acidophilus,8.9,10,30.0,501.5
+Vaginal Yeast Infection,Diflucan,6.464285714285714,56,31.5,340.5
+Vaginal Yeast Infection,Fluconazole,6.971751412429379,177,21.0,368.0
+Vaginal Yeast Infection,Itraconazole,9.166666666666666,6,13.5,247.5
+Vaginal Yeast Infection,Lactobacillus acidophilus,8.285714285714286,7,46.0,264.0
+Vaginal Yeast Infection,Miconazole,3.0180541624874624,997,5.0,436.0
+Vaginal Yeast Infection,Monistat 1-Day or Night Combination Pack,1.4166666666666667,12,5.5,385.5
+Vaginal Yeast Infection,Monistat 3-Day Combination Pack,3.704081632653061,98,6.0,406.0
+Vaginal Yeast Infection,Monistat 7,3.032258064516129,62,4.5,423.0
+Vaginal Yeast Infection,Monistat 7-Day Combination Pack,3.7916666666666665,72,7.0,471.0
+Vaginal Yeast Infection,Terconazole,6.340909090909091,44,12.5,415.0
+Vaginal Yeast Infection,Tioconazole,4.477337110481586,706,4.0,473.5
+Vaginal Yeast Infection,Vagistat-1,6.571428571428571,7,6.0,328.0
+Weight Loss,Adipex-P,9.058823529411764,255,42.0,520.0
+Weight Loss,Belviq,7.858267716535433,381,43.0,453.0
+Weight Loss,Bupropion / naltrexone,6.318352059925093,267,15.0,563.0
+Weight Loss,Contrave,6.380228136882129,263,15.0,577.0
+Weight Loss,Fastin,7.171428571428572,35,56.0,326.0
+Weight Loss,Ionamin,7.285714285714286,7,27.0,629.0
+Weight Loss,Liraglutide,7.903614457831325,166,13.0,531.0
+Weight Loss,Lorcaserin,7.919896640826873,387,41.0,446.0
+Weight Loss,Megestrol,8.636363636363637,11,26.0,497.0
+Weight Loss,Phentermine,8.799339388934765,1211,20.0,502.0
+Weight Loss,Phentermine / topiramate,7.847389558232932,249,36.0,564.0
+Weight Loss,Qsymia,7.695652173913044,207,43.0,543.0
+Weight Loss,Saxenda,8.294736842105262,95,12.0,508.0
+Weight Loss,Victoza,8.142857142857142,63,26.0,546.0
+ibromyalgia,Amitriptyline,6.6923076923076925,52,39.0,407.5
+ibromyalgia,Amrix,7.5,6,30.0,349.5
+ibromyalgia,Armodafinil,8.142857142857142,7,43.0,390.0
+ibromyalgia,Cyclobenzaprine,7.620689655172414,29,30.0,341.0
+ibromyalgia,Cymbalta,6.438356164383562,146,31.0,419.0
+ibromyalgia,Desvenlafaxine,8.153846153846153,13,19.0,396.0
+ibromyalgia,Desyrel,7.166666666666667,6,31.5,186.0
+ibromyalgia,Duloxetine,6.5394736842105265,152,29.0,414.5
+ibromyalgia,Elavil,5.785714285714286,14,53.5,294.5
+ibromyalgia,Escitalopram,8.6,10,33.5,230.0
+ibromyalgia,Flexeril,7.8,10,55.5,359.5
+ibromyalgia,Fluoxetine,6.5,6,46.5,216.5
+ibromyalgia,Gabapentin,6.653061224489796,98,42.5,464.5
+ibromyalgia,Guaifenesin,8.36,50,54.0,534.0
+ibromyalgia,Lexapro,8.428571428571429,7,50.0,158.0
+ibromyalgia,Lyrica,6.603174603174603,189,41.0,492.0
+ibromyalgia,Meloxicam,7.35,20,45.5,333.0
+ibromyalgia,Metaxalone,8.3125,16,38.0,240.5
+ibromyalgia,Milnacipran,6.65,200,33.0,520.5
+ibromyalgia,Mobic,7.5,6,55.5,302.0
+ibromyalgia,Mucinex,7.722222222222222,18,102.0,495.5
+ibromyalgia,Nabilone,8.4,5,54.0,183.0
+ibromyalgia,Naltrexone,7.533333333333333,15,46.0,451.0
+ibromyalgia,Neurontin,6.4,20,42.5,214.5
+ibromyalgia,Nuvigil,8.333333333333334,6,75.5,654.5
+ibromyalgia,Prednisone,8.45,20,27.0,413.5
+ibromyalgia,Pregabalin,6.495283018867925,212,39.0,445.0
+ibromyalgia,Pristiq,7.090909090909091,11,16.0,338.0
+ibromyalgia,Savella,6.826923076923077,208,33.0,534.0
+ibromyalgia,Skelaxin,8.142857142857142,14,41.5,243.5
+ibromyalgia,Sodium oxybate,7.714285714285714,7,54.0,234.0
+ibromyalgia,Topamax,5.5,14,42.5,331.5
+ibromyalgia,Topiramate,6.24,25,30.0,332.0
+ibromyalgia,Tramadol,7.395604395604396,91,37.0,456.0
+ibromyalgia,Trazodone,7.0,21,24.0,245.0
+ibromyalgia,Ultram,6.8,20,41.0,372.0
+ibromyalgia,Venlafaxine,7.076923076923077,26,34.0,439.0
+ibromyalgia,Xyrem,7.166666666666667,6,56.5,225.5

@@ -1,0 +1,5 @@
+Model,Accuracy,F1-macro
+Decision Tree,0.5827,0.4382
+Random Forest,0.6082,0.4214
+KNN (k=5),0.6373,0.4124
+Logistic Regression,0.6566,0.3744
